@@ -1,0 +1,32 @@
+[
+    {
+        "date": "2025-08-03 01:47:12",
+        "entry": "I am sick I am sick",
+        "mood": "Negative",
+        "score": -0.7142857142857143
+    },
+    {
+        "date": "2025-08-03 01:48:36",
+        "entry": "I am sick",
+        "mood": "Negative",
+        "score": -0.7142857142857143
+    },
+    {
+        "date": "2025-08-03 01:49:52",
+        "entry": "I am sick",
+        "mood": "Negative",
+        "score": -0.7142857142857143
+    },
+    {
+        "date": "2025-08-03 01:50:36",
+        "entry": "I am",
+        "mood": "Neutral",
+        "score": 0.0
+    },
+    {
+        "date": "2025-08-03 01:50:51",
+        "entry": "hello I am waiting",
+        "mood": "Neutral",
+        "score": 0.0
+    }
+]
